@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Curved 3D Carousel — Proyectos de Guille</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="who">Guille Ortega · <b>Java / Frontend / Bases de datos</b> · Badajoz</div>
+      <h1>Mis proyectos,<br>en <span class="curve">curva 3D</span>.</h1>
+    </div>
+    <p class="lede">Demo de <strong>curved 3D carousel</strong> con CSS 3D y un poco de JavaScript, sin librerías. <strong>Arrastra, desliza o usa las flechas</strong> — y abajo puedes tocar la curvatura en directo.</p>
+  </header>
+
+  <section class="stage" id="stage" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Proyectos de Guille. Usa las flechas izquierda y derecha para moverte.">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="track" id="track">
+
+      <article class="card" style="--a1:#1d4ed8;--a2:#0ea5e9" data-accent="#2563eb">
+        <div class="art">
+          <span class="badge">Proyecto final · DAW</span><span class="num">01</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="rgba(255,255,255,.14)"><circle cx="300" cy="36" r="70"/><circle cx="36" cy="228" r="52"/></g>
+            <g>
+              <rect x="58" y="58" width="150" height="150" rx="14" fill="rgba(255,255,255,.96)"/>
+              <g fill="#16233c">
+                <rect x="76" y="82" width="7" height="66"/><rect x="88" y="82" width="3" height="66"/>
+                <rect x="96" y="82" width="11" height="66"/><rect x="112" y="82" width="4" height="66"/>
+                <rect x="121" y="82" width="8" height="66"/><rect x="134" y="82" width="3" height="66"/>
+                <rect x="142" y="82" width="13" height="66"/><rect x="160" y="82" width="5" height="66"/>
+                <rect x="170" y="82" width="9" height="66"/><rect x="184" y="82" width="4" height="66"/>
+              </g>
+              <rect x="76" y="162" width="74" height="10" rx="5" fill="#b9c6dc"/>
+              <rect x="76" y="180" width="48" height="10" rx="5" fill="#d5deee"/>
+            </g>
+            <g>
+              <rect x="228" y="84" width="34" height="112" rx="10" fill="rgba(255,255,255,.35)"/>
+              <rect x="228" y="140" width="34" height="56" rx="10" fill="#fbbf24"/>
+              <rect x="272" y="64" width="34" height="132" rx="10" fill="rgba(255,255,255,.35)"/>
+              <rect x="272" y="112" width="34" height="84" rx="10" fill="#34d399"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>TFG_GOG</h2>
+          <p>App de gestión de laboratorio con etiquetas de código de barras para las muestras.</p>
+          <div class="chips"><span class="chip hot">Laboratorio</span><span class="chip">Código de barras</span><span class="chip">GitHub</span></div>
+        </div>
+      </article>
+
+      <article class="card" style="--a1:#15803d;--a2:#22c55e" data-accent="#16a34a">
+        <div class="art">
+          <span class="badge">DAM · En curso</span><span class="num">02</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="rgba(255,255,255,.14)"><circle cx="44" cy="30" r="62"/><circle cx="318" cy="232" r="58"/></g>
+            <g>
+              <rect x="118" y="26" width="114" height="220" rx="20" fill="#101a12"/>
+              <rect x="127" y="42" width="96" height="188" rx="12" fill="#f2fbf4"/>
+              <rect x="127" y="42" width="96" height="40" rx="12" fill="#16a34a"/>
+              <circle cx="146" cy="62" r="9" fill="rgba(255,255,255,.85)"/>
+              <rect x="162" y="56" width="46" height="9" rx="4.5" fill="rgba(255,255,255,.85)"/>
+              <rect x="139" y="96" width="72" height="34" rx="9" fill="#dcf5e3"/>
+              <rect x="139" y="140" width="72" height="34" rx="9" fill="#e7f7ec"/>
+              <rect x="139" y="184" width="72" height="30" rx="15" fill="#16a34a"/>
+              <rect x="158" y="195" width="34" height="8" rx="4" fill="#fff"/>
+            </g>
+            <g fill="rgba(255,255,255,.75)">
+              <circle cx="72" cy="96" r="7"/><circle cx="282" cy="82" r="9"/><circle cx="262" cy="176" r="6"/><circle cx="86" cy="188" r="8"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>PMDM · Android</h2>
+          <p>Programación multimedia y dispositivos móviles: las prácticas de Android del DAM, tema a tema.</p>
+          <div class="chips"><span class="chip hot">Android</span><span class="chip">Android Studio</span><span class="chip">GitHub</span></div>
+        </div>
+      </article>
+
+      <article class="card" style="--a1:#7c2d12;--a2:#f97316" data-accent="#ea580c">
+        <div class="art">
+          <span class="badge">DAM · En curso</span><span class="num">03</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="rgba(255,255,255,.13)"><circle cx="312" cy="44" r="66"/><circle cx="30" cy="222" r="54"/></g>
+            <g stroke="rgba(255,255,255,.65)" stroke-width="3">
+              <line x1="175" y1="128" x2="86" y2="70"/><line x1="175" y1="128" x2="264" y2="70"/>
+              <line x1="175" y1="128" x2="86" y2="190"/><line x1="175" y1="128" x2="264" y2="190"/>
+              <line x1="86" y1="70" x2="264" y2="70"/><line x1="86" y1="190" x2="264" y2="190"/>
+            </g>
+            <g>
+              <circle cx="175" cy="128" r="34" fill="#fff"/>
+              <text x="175" y="137" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="19" font-weight="700" fill="#9a3412">Java</text>
+              <circle cx="86" cy="70" r="17" fill="#fdba74"/><circle cx="264" cy="70" r="17" fill="#ffedd5"/>
+              <circle cx="86" cy="190" r="17" fill="#ffedd5"/><circle cx="264" cy="190" r="17" fill="#fdba74"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>PSP · Java</h2>
+          <p>Programación de servicios y procesos: hilos, concurrencia y comunicación entre procesos en Java.</p>
+          <div class="chips"><span class="chip hot">Java</span><span class="chip">Concurrencia</span><span class="chip">GitHub</span></div>
+        </div>
+      </article>
+
+      <article class="card" style="--a1:#5b21b6;--a2:#a855f7" data-accent="#9333ea">
+        <div class="art">
+          <span class="badge">DAM · En curso</span><span class="num">04</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="rgba(255,255,255,.13)"><circle cx="40" cy="40" r="60"/><circle cx="322" cy="220" r="64"/></g>
+            <g>
+              <rect x="52" y="44" width="246" height="172" rx="16" fill="rgba(255,255,255,.96)"/>
+              <rect x="52" y="44" width="246" height="36" rx="16" fill="#ede9fe"/>
+              <circle cx="74" cy="62" r="6" fill="#a855f7"/><circle cx="94" cy="62" r="6" fill="#c4b5fd"/><circle cx="114" cy="62" r="6" fill="#ddd6fe"/>
+              <g>
+                <rect x="74" y="150" width="30" height="44" rx="6" fill="#c4b5fd"/>
+                <rect x="116" y="126" width="30" height="68" rx="6" fill="#a855f7"/>
+                <rect x="158" y="140" width="30" height="54" rx="6" fill="#c4b5fd"/>
+                <rect x="200" y="104" width="30" height="90" rx="6" fill="#7c3aed"/>
+              </g>
+              <rect x="244" y="98" width="38" height="10" rx="5" fill="#ddd6fe"/>
+              <rect x="244" y="118" width="38" height="10" rx="5" fill="#ede9fe"/>
+              <rect x="244" y="138" width="26" height="10" rx="5" fill="#ede9fe"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>SGE</h2>
+          <p>Sistemas de gestión empresarial: cómo funciona por dentro el software que mueve una empresa.</p>
+          <div class="chips"><span class="chip hot">Gestión</span><span class="chip">Empresa</span><span class="chip">DAM</span></div>
+        </div>
+      </article>
+
+      <article class="card" style="--a1:#0f766e;--a2:#14b8a6" data-accent="#0d9488">
+        <div class="art">
+          <span class="badge">Prácticas · DAW</span><span class="num">05</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="rgba(255,255,255,.13)"><circle cx="314" cy="38" r="62"/><circle cx="34" cy="226" r="56"/></g>
+            <g>
+              <rect x="46" y="40" width="258" height="180" rx="16" fill="rgba(255,255,255,.96)"/>
+              <rect x="46" y="40" width="258" height="34" rx="16" fill="#ccfbf1"/>
+              <circle cx="68" cy="57" r="6" fill="#14b8a6"/><circle cx="88" cy="57" r="6" fill="#5eead4"/><circle cx="108" cy="57" r="6" fill="#99f6e4"/>
+              <rect x="128" y="49" width="120" height="16" rx="8" fill="#fff"/>
+              <rect x="66" y="92" width="96" height="14" rx="7" fill="#134e4a"/>
+              <rect x="66" y="116" width="140" height="10" rx="5" fill="#b7d8d2"/>
+              <rect x="66" y="134" width="118" height="10" rx="5" fill="#cfe7e2"/>
+              <rect x="66" y="162" width="84" height="34" rx="17" fill="#0d9488"/>
+              <rect x="86" y="175" width="44" height="8" rx="4" fill="#fff"/>
+              <rect x="222" y="92" width="62" height="104" rx="12" fill="#99f6e4"/>
+              <circle cx="253" cy="126" r="17" fill="#0f766e"/>
+              <rect x="234" y="156" width="38" height="8" rx="4" fill="#5fb8ab"/>
+              <rect x="240" y="172" width="26" height="8" rx="4" fill="#8fd0c4"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>ADA Sistemas</h2>
+          <p>Prácticas del DAW: mejoras de frontend y trabajo con bases de datos en un entorno real.</p>
+          <div class="chips"><span class="chip hot">Frontend</span><span class="chip">Bases de datos</span><span class="chip">DAW</span></div>
+        </div>
+      </article>
+
+      <article class="card" style="--a1:#b45309;--a2:#f59e0b" data-accent="#d97706">
+        <div class="art">
+          <span class="badge">Formación · Energía</span><span class="num">06</span>
+          <svg viewBox="0 0 350 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="268" cy="66" r="34" fill="#fde68a"/>
+            <g stroke="#fde68a" stroke-width="5" stroke-linecap="round">
+              <line x1="268" y1="12" x2="268" y2="24"/><line x1="268" y1="108" x2="268" y2="120"/>
+              <line x1="214" y1="66" x2="226" y2="66"/><line x1="310" y1="66" x2="322" y2="66"/>
+              <line x1="230" y1="28" x2="238" y2="36"/><line x1="298" y1="96" x2="306" y2="104"/>
+              <line x1="306" y1="28" x2="298" y2="36"/><line x1="238" y1="96" x2="230" y2="104"/>
+            </g>
+            <g>
+              <polygon points="52,214 196,128 300,128 172,214" fill="#1e3a5f"/>
+              <g stroke="#7dd3fc" stroke-width="3">
+                <line x1="88" y1="193" x2="224" y2="128"/><line x1="126" y1="214" x2="252" y2="128"/>
+                <line x1="74" y1="186" x2="252" y2="186"/><line x1="102" y1="158" x2="278" y2="158"/>
+              </g>
+              <polygon points="52,214 196,128 300,128 172,214" fill="none" stroke="#dbeafe" stroke-width="5" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <h2>Energía solar</h2>
+          <p>Grado superior en eficiencia energética: diseño de instalaciones solares térmicas y fotovoltaicas, y auditoría energética.</p>
+          <div class="chips"><span class="chip hot">Solar</span><span class="chip">Eficiencia</span><span class="chip">Agenex</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="controls">
+    <button class="arrow" id="prevBtn" type="button" aria-label="Proyecto anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="dots" id="dots" role="group" aria-label="Ir a un proyecto"></div>
+    <div class="counter"><b id="curNum">01</b> / 06</div>
+    <button class="arrow" id="nextBtn" type="button" aria-label="Proyecto siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+  <p class="hint">Arrastra con el ratón, desliza con el dedo o pulsa una tarjeta lateral para traerla al centro.</p>
+
+  <div class="below">
+    <section class="panel" aria-label="Detalle del proyecto">
+      <div id="detailBox">
+        <div class="kicker" id="detailKicker">Proyecto final · DAW</div>
+        <h3 id="detailTitle">TFG_GOG</h3>
+        <p id="detailText"></p>
+        <div id="detailMeta"></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Ajustes del efecto">
+      <div class="kicker">Pruébalo tú</div>
+      <h3>Ajusta el efecto</h3>
+      <div class="slider-row">
+        <label for="curveRange">Curvatura</label>
+        <input type="range" id="curveRange" min="0" max="52" step="1" value="30">
+        <output id="curveOut">30°</output>
+      </div>
+      <div class="slider-row">
+        <label for="depthRange">Profundidad</label>
+        <input type="range" id="depthRange" min="0" max="300" step="5" value="175">
+        <output id="depthOut">175px</output>
+      </div>
+      <div class="slider-row">
+        <label for="gapRange">Separación</label>
+        <input type="range" id="gapRange" min="52" max="98" step="1" value="76">
+        <output id="gapOut">76%</output>
+      </div>
+      <div class="toggle-row">
+        <span>Giro automático<small>Se pausa al pasar el ratón o al arrastrar</small></span>
+        <button class="switch" id="autoToggle" type="button" aria-pressed="true" aria-label="Activar o desactivar el giro automático"></button>
+      </div>
+    </section>
+  </div>
+
+  <section class="panel code-panel" aria-label="Código del efecto">
+    <div class="code-head">
+      <div>
+        <div class="kicker">Así se hace</div>
+        <h3>El truco, en 7 líneas</h3>
+      </div>
+      <button class="copy-btn" id="copyBtn" type="button">Copiar código</button>
+    </div>
+    <pre id="codeBlock"></pre>
+    <p class="code-note">Cada tarjeta recibe su <code>--offset</code>: la distancia al centro (0 en la central, ±1, ±2 en las laterales). Con ese único número, CSS la desplaza, la aleja y la gira. En JavaScript solo hay que mover un índice con arrastre, inercia y <em>snap</em> a la tarjeta más cercana — y respetar <code>prefers-reduced-motion</code>.</p>
+  </section>
+
+  <footer><b>Guille Ortega Gallardo</b> · Desarrollador web y multiplataforma · Badajoz<br>Los proyectos están en GitHub como <b>GuilleOrtegaGallardo</b>.</footer>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
